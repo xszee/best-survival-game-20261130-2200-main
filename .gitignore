@@ -1,0 +1,10 @@
+# Local planning / kit material — never part of the submitted snapshot.
+BUILD_PLAN.md
+kit/
+kit.tar.gz
+out/
+out-a/
+out-b/
+bundle.tar.gz
+transcripts.tar.gz
+usage.jsonl
