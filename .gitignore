@@ -6,5 +6,7 @@ out/
 out-a/
 out-b/
 bundle.tar.gz
+bundle-draft.tar.gz
 transcripts.tar.gz
 usage.jsonl
+prompt.txt
